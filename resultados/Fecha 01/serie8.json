@@ -1,0 +1,83 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 3,
+      "name": "ALTAMIRANO Roy",
+      "rec": 0.0,
+      "rec_str": "1:20.936",
+      "t_final": "1:20.936",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 6,
+      "name": "MANCINI Esteban",
+      "rec": 0.0,
+      "rec_str": "1:21.661",
+      "t_final": "1:21.661",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 10,
+      "name": "PUCCINELLI Carlos",
+      "rec": 0.0,
+      "rec_str": "1:22.876",
+      "t_final": "1:22.876",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 46,
+      "name": "ZUBELDIA Rodrigo",
+      "rec": 0.0,
+      "rec_str": "1:24.415",
+      "t_final": "1:24.415",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 135,
+      "name": "SEMERARO Nahuel",
+      "rec": 0.0,
+      "rec_str": "1:25.315",
+      "t_final": "1:25.315",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 113,
+      "name": "DONADIO Manuel",
+      "rec": 0.0,
+      "rec_str": "1:25.910",
+      "t_final": "1:25.910",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 137,
+      "name": "DAILOFF Numa",
+      "rec": 0.0,
+      "rec_str": "1:26.166",
+      "t_final": "1:28.166",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    }
+  ]
+}
