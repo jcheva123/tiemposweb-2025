@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 103,
+      "name": "LASTRA MELER Matias",
+      "rec": 0.0,
+      "rec_str": "1:39.652",
+      "t_final": "1:39.652",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 48,
+      "name": "DAILOFF Ramiro",
+      "rec": 0.0,
+      "rec_str": "1:40.011",
+      "t_final": "1:40.011",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 18,
+      "name": "ROTH Ezequiel",
+      "rec": 0.0,
+      "rec_str": "1:39.160",
+      "t_final": "1:40.160",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 4,
+      "number": 12,
+      "name": "BURGOS Sebastian",
+      "rec": 0.0,
+      "rec_str": "1:40.255",
+      "t_final": "1:40.255",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 11,
+      "name": "COLANERI Agustin",
+      "rec": 0.0,
+      "rec_str": "1:41.503",
+      "t_final": "1:41.503",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 15,
+      "name": "ALTAMIRANO Kevin",
+      "rec": 0.0,
+      "rec_str": "1:41.698",
+      "t_final": "1:41.698",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 7,
+      "name": "RESOLA Johnatan",
+      "rec": 0.0,
+      "rec_str": "1:40.887",
+      "t_final": "1:41.887",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 8,
+      "number": 24,
+      "name": "GRILL Lucas",
+      "rec": 0.0,
+      "rec_str": "1:42.447",
+      "t_final": "1:42.447",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 9,
+      "number": 121,
+      "name": "AXEL GARABAN",
+      "rec": 0.0,
+      "rec_str": "1:42.903",
+      "t_final": "1:42.903",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 10,
+      "number": 131,
+      "name": "NAPOLI Cristian",
+      "rec": 0.0,
+      "rec_str": "1:43.237",
+      "t_final": "1:43.237",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 11,
+      "number": 19,
+      "name": "PAGLIALUNGA Eros",
+      "rec": 6.0,
+      "rec_str": "1:42.448",
+      "t_final": "1:44.448",
+      "laps": 1,
+      "penalty": null,
+      "penalty_note": "Puesto + 2\" falsa largada"
+    },
+    {
+      "position": 12,
+      "number": 53,
+      "name": "MONTANARI Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:43.490",
+      "t_final": "1:44.490",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    }
+  ]
+}
