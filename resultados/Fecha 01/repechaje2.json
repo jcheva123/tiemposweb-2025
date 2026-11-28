@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 46,
+      "name": "ZUBELDIA Rodrigo",
+      "rec": 0.0,
+      "rec_str": "1:22.368",
+      "t_final": "1:22.368",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 33,
+      "name": "ZABALEGUI Martin",
+      "rec": 0.0,
+      "rec_str": "1:23.734",
+      "t_final": "1:23.734",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 47,
+      "name": "AUSILI Marcelo",
+      "rec": 0.0,
+      "rec_str": "1:24.152",
+      "t_final": "1:24.152",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 98,
+      "name": "PEREZ Fabio",
+      "rec": 0.0,
+      "rec_str": "1:26.257",
+      "t_final": "1:26.257",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 122,
+      "name": "MARCOS Alihuen",
+      "rec": 0.0,
+      "rec_str": "1:26.471",
+      "t_final": "1:26.471",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 133,
+      "name": "ANDRADA Juan Manuel",
+      "rec": 0.0,
+      "rec_str": "1:26.710",
+      "t_final": "1:26.710",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 54,
+      "name": "MOYANO Antonio",
+      "rec": 0.0,
+      "rec_str": "1:27.846",
+      "t_final": "1:27.846",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 113,
+      "name": "DONADIO Manuel",
+      "rec": 5.0,
+      "rec_str": "1:26.258",
+      "t_final": "1:28.258",
+      "laps": 1,
+      "penalty": null,
+      "penalty_note": "Puesto + 2\" falsa largada"
+    },
+    {
+      "position": 9,
+      "number": 129,
+      "name": "JACOB Kevin",
+      "rec": 0.0,
+      "rec_str": "1:29.471",
+      "t_final": "1:29.471",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 10,
+      "number": 135,
+      "name": "SEMERARO Nahuel",
+      "rec": 0.0,
+      "rec_str": "1:32.101",
+      "t_final": "1:32.101",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 11,
+      "number": 141,
+      "name": "BLANC Lucas",
+      "rec": 0.0,
+      "rec_str": "1:17.430",
+      "t_final": "1:17.430",
+      "laps": 4,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 12,
+      "number": 114,
+      "name": "BAEZA Leandro",
+      "rec": 0.0,
+      "rec_str": "0:37.797",
+      "t_final": "0:37.797",
+      "laps": 2,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
