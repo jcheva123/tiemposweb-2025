@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 2,
+      "name": "VALLEJOS Luciano",
+      "rec": 0.0,
+      "rec_str": "1:36.795",
+      "t_final": "1:36.795",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 6,
+      "name": "MANCINI Esteban",
+      "rec": 0.0,
+      "rec_str": "1:37.330",
+      "t_final": "1:37.330",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 3,
+      "name": "ALTAMIRANO Roy",
+      "rec": 0.0,
+      "rec_str": "1:38.359",
+      "t_final": "1:38.359",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 18,
+      "name": "ROTH Ezequiel",
+      "rec": 0.0,
+      "rec_str": "1:39.555",
+      "t_final": "1:39.555",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 12,
+      "name": "BURGOS Sebastian",
+      "rec": 0.0,
+      "rec_str": "1:39.000",
+      "t_final": "1:40.000",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 6,
+      "number": 11,
+      "name": "COLANERI Agustin",
+      "rec": 0.0,
+      "rec_str": "1:40.250",
+      "t_final": "1:40.250",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 121,
+      "name": "AXEL GARABAN",
+      "rec": 0.0,
+      "rec_str": "1:40.642",
+      "t_final": "1:40.642",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 101,
+      "name": "PERUGINI Rodrigo",
+      "rec": 0.0,
+      "rec_str": "1:41.272",
+      "t_final": "1:41.272",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 9,
+      "number": 46,
+      "name": "ZUBELDIA Rodrigo",
+      "rec": 0.0,
+      "rec_str": "1:42.175",
+      "t_final": "1:42.175",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 10,
+      "number": 69,
+      "name": "PERUGINI Flavio",
+      "rec": 0.0,
+      "rec_str": "1:42.241",
+      "t_final": "1:42.241",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 11,
+      "number": 13,
+      "name": "BONIVARDO Fernando",
+      "rec": 0.0,
+      "rec_str": "1:41.572",
+      "t_final": "1:42.572",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 12,
+      "number": 45,
+      "name": "BRAY Juan P",
+      "rec": 0.0,
+      "rec_str": "1:42.870",
+      "t_final": "1:42.870",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
