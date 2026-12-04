@@ -1,0 +1,72 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 4,
+      "name": "OYOLA Matias Sebastian",
+      "rec": 0.0,
+      "rec_str": "1:20.949",
+      "t_final": "1:20.949",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 12,
+      "name": "BURGOS Sebastian",
+      "rec": 0.0,
+      "rec_str": "1:21.296",
+      "t_final": "1:21.296",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 149,
+      "name": "CALAHORRA Roberto",
+      "rec": 0.0,
+      "rec_str": "1:22.393",
+      "t_final": "1:22.393",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 135,
+      "name": "SEMERARO Nahuel",
+      "rec": 0.0,
+      "rec_str": "1:24.454",
+      "t_final": "1:24.454",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 122,
+      "name": "MARCOS Alihuen",
+      "rec": 0.0,
+      "rec_str": "1:24.804",
+      "t_final": "1:24.804",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 66,
+      "name": "HOCK Gaston",
+      "rec": 0.0,
+      "rec_str": "1:25.147",
+      "t_final": "1:25.147",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
