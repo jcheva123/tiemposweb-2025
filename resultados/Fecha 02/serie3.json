@@ -1,0 +1,94 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 24,
+      "name": "GRILL Lucas",
+      "rec": 0.0,
+      "rec_str": "1:22.461",
+      "t_final": "1:22.461",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 22,
+      "name": "DUPONT Braian",
+      "rec": 0.0,
+      "rec_str": "1:23.715",
+      "t_final": "1:23.715",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 34,
+      "name": "TORRES Luciano",
+      "rec": 0.0,
+      "rec_str": "1:24.100",
+      "t_final": "1:24.100",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 40,
+      "name": "DAILOFF Nehuen",
+      "rec": 0.0,
+      "rec_str": "1:24.816",
+      "t_final": "1:24.816",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 29,
+      "name": "CUTINI Gustavo",
+      "rec": 0.0,
+      "rec_str": "1:25.348",
+      "t_final": "1:25.348",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 38,
+      "name": "MACAZAGA Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:24.427",
+      "t_final": "1:25.427",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 7,
+      "number": 23,
+      "name": "REY Javier",
+      "rec": 0.0,
+      "rec_str": "0:19.507",
+      "t_final": "0:19.507",
+      "laps": 1,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 47,
+      "name": "AUSILI Marcelo",
+      "rec": 0.0,
+      "rec_str": "0:02.806",
+      "t_final": "0:02.806",
+      "laps": 0,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
