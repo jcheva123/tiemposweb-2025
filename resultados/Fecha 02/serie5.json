@@ -1,0 +1,94 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 131,
+      "name": "NAPOLI Cristian",
+      "rec": 0.0,
+      "rec_str": "1:22.040",
+      "t_final": "1:22.040",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 13,
+      "name": "BONIVARDO Fernando",
+      "rec": 0.0,
+      "rec_str": "1:22.337",
+      "t_final": "1:22.337",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 91,
+      "name": "CALVO Jose Maria",
+      "rec": 0.0,
+      "rec_str": "1:24.951",
+      "t_final": "1:24.951",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 100,
+      "name": "CAPDEVILLA Emiliano",
+      "rec": 0.0,
+      "rec_str": "1:24.065",
+      "t_final": "1:25.065",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 5,
+      "number": 39,
+      "name": "AUSILI Agustin",
+      "rec": 0.0,
+      "rec_str": "1:25.528",
+      "t_final": "1:25.528",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 132,
+      "name": "TANTUFERI Valentin",
+      "rec": 0.0,
+      "rec_str": "1:26.490",
+      "t_final": "1:26.490",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 129,
+      "name": "JACOB Kevin",
+      "rec": 0.0,
+      "rec_str": "1:27.194",
+      "t_final": "1:27.194",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 43,
+      "name": "FRITZ Jorge",
+      "rec": 0.0,
+      "rec_str": "0:19.498",
+      "t_final": "0:20.498",
+      "laps": 1,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    }
+  ]
+}
