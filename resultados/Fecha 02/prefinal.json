@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 32,
+      "name": "GARCIA Joaquin",
+      "rec": 0.0,
+      "rec_str": "1:48.104",
+      "t_final": "1:48.104",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 20,
+      "name": "TODINO Juan",
+      "rec": 0.0,
+      "rec_str": "1:49.251",
+      "t_final": "1:49.251",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 137,
+      "name": "DAILOFF Numa",
+      "rec": 0.0,
+      "rec_str": "1:50.141",
+      "t_final": "1:50.141",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 29,
+      "name": "CUTINI Gustavo",
+      "rec": 0.0,
+      "rec_str": "1:51.942",
+      "t_final": "1:51.942",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 22,
+      "name": "DUPONT Braian",
+      "rec": 0.0,
+      "rec_str": "1:54.580",
+      "t_final": "1:54.580",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 38,
+      "name": "MACAZAGA Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:54.870",
+      "t_final": "1:54.870",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 12,
+      "name": "BURGOS Sebastian",
+      "rec": 0.0,
+      "rec_str": "1:55.035",
+      "t_final": "1:55.035",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 54,
+      "name": "MOYANO Antonio",
+      "rec": 0.0,
+      "rec_str": "1:54.093",
+      "t_final": "1:56.093",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 9,
+      "number": 87,
+      "name": "CALVO Juan Ignacio",
+      "rec": 0.0,
+      "rec_str": "1:56.410",
+      "t_final": "1:56.410",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 10,
+      "number": 59,
+      "name": "TOLEDO Joaquin",
+      "rec": 0.0,
+      "rec_str": "1:56.458",
+      "t_final": "1:56.458",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 11,
+      "number": 101,
+      "name": "PERUGINI Rodrigo",
+      "rec": 0.0,
+      "rec_str": "1:55.492",
+      "t_final": "1:56.492",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 12,
+      "number": 35,
+      "name": "BREZINA Gonzalo",
+      "rec": 0.0,
+      "rec_str": "1:57.016",
+      "t_final": "1:57.016",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}

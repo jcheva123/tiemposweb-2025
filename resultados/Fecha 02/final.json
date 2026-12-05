@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 6,
+      "name": "MANCINI Esteban",
+      "rec": 0.0,
+      "rec_str": "2:22.518",
+      "t_final": "2:22.518",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 2,
+      "name": "VALLEJOS Luciano",
+      "rec": 0.0,
+      "rec_str": "2:23.979",
+      "t_final": "2:23.979",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 77,
+      "name": "ROUAIX Javier",
+      "rec": 0.0,
+      "rec_str": "2:24.371",
+      "t_final": "2:24.371",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 118,
+      "name": "CAPUTO Fernando",
+      "rec": 0.0,
+      "rec_str": "2:24.612",
+      "t_final": "2:24.612",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 3,
+      "name": "ALTAMIRANO Roy",
+      "rec": 0.0,
+      "rec_str": "2:23.675",
+      "t_final": "2:25.675",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 6,
+      "number": 4,
+      "name": "OYOLA Matias Sebastian",
+      "rec": 0.0,
+      "rec_str": "2:28.977",
+      "t_final": "2:28.977",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 24,
+      "name": "GRILL Lucas",
+      "rec": 0.0,
+      "rec_str": "2:29.420",
+      "t_final": "2:29.420",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 1,
+      "name": "FRANCHI Luciano",
+      "rec": 0.0,
+      "rec_str": "2:29.458",
+      "t_final": "2:29.458",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 9,
+      "number": 33,
+      "name": "ZABALEGUI Martin",
+      "rec": 0.0,
+      "rec_str": "2:28.619",
+      "t_final": "2:29.619",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 10,
+      "number": 121,
+      "name": "AXEL GARABAN",
+      "rec": 0.0,
+      "rec_str": "2:31.141",
+      "t_final": "2:31.141",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 11,
+      "number": 18,
+      "name": "ROTH Ezequiel",
+      "rec": 0.0,
+      "rec_str": "2:33.531",
+      "t_final": "2:33.531",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 12,
+      "number": 46,
+      "name": "ZUBELDIA Rodrigo",
+      "rec": 0.0,
+      "rec_str": "2:37.830",
+      "t_final": "2:38.830",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    }
+  ]
+}
