@@ -1,0 +1,50 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 53,
+      "name": "MONTANARI Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:19.237",
+      "t_final": "1:19.237",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 87,
+      "name": "CALVO Juan Ignacio",
+      "rec": 0.0,
+      "rec_str": "1:20.815",
+      "t_final": "1:20.815",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 38,
+      "name": "MACAZAGA Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:22.152",
+      "t_final": "1:22.152",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 149,
+      "name": "CALAHORRA Roberto",
+      "rec": 0.0,
+      "rec_str": "1:30.568",
+      "t_final": "1:30.568",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
