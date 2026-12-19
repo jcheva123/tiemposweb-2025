@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 118,
+      "name": "CAPUTO Fernando",
+      "rec": 0.0,
+      "rec_str": "1:36.718",
+      "t_final": "1:36.718",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 15,
+      "name": "ALTAMIRANO Kevin",
+      "rec": 0.0,
+      "rec_str": "1:37.567",
+      "t_final": "1:37.567",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 7,
+      "name": "RESOLA Johnatan",
+      "rec": 0.0,
+      "rec_str": "1:37.794",
+      "t_final": "1:37.794",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 32,
+      "name": "GARCIA Joaquin",
+      "rec": 0.0,
+      "rec_str": "1:39.402",
+      "t_final": "1:39.402",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 40,
+      "name": "DAILOFF Nehuen",
+      "rec": 0.0,
+      "rec_str": "1:39.697",
+      "t_final": "1:39.697",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 53,
+      "name": "MONTANARI Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:39.850",
+      "t_final": "1:39.850",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 12,
+      "name": "BURGOS Sebastian",
+      "rec": 0.0,
+      "rec_str": "1:40.088",
+      "t_final": "1:40.088",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 18,
+      "name": "ROTH Ezequiel",
+      "rec": 0.0,
+      "rec_str": "1:40.138",
+      "t_final": "1:40.138",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 9,
+      "number": 29,
+      "name": "CUTINI Gustavo",
+      "rec": 0.0,
+      "rec_str": "1:41.097",
+      "t_final": "1:41.097",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 10,
+      "number": 21,
+      "name": "PEREZ MELER Agustin",
+      "rec": 0.0,
+      "rec_str": "1:41.333",
+      "t_final": "1:41.333",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 11,
+      "number": 20,
+      "name": "TODINO Juan",
+      "rec": 0.0,
+      "rec_str": "1:43.698",
+      "t_final": "1:43.698",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 12,
+      "number": 158,
+      "name": "GONZALEZ Gustavo",
+      "rec": 0.0,
+      "rec_str": "0:39.667",
+      "t_final": "0:39.667",
+      "laps": 2,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
