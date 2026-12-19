@@ -1,0 +1,94 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 6,
+      "name": "MANCINI Esteban",
+      "rec": 0.0,
+      "rec_str": "1:19.103",
+      "t_final": "1:19.103",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 10,
+      "name": "PUCCINELLI Carlos",
+      "rec": 0.0,
+      "rec_str": "1:20.060",
+      "t_final": "1:20.060",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 16,
+      "name": "RODRIGUEZ Juan Cruz",
+      "rec": 0.0,
+      "rec_str": "1:20.374",
+      "t_final": "1:20.374",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 88,
+      "name": "PALMA Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:21.745",
+      "t_final": "1:21.745",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 29,
+      "name": "CUTINI Gustavo",
+      "rec": 0.0,
+      "rec_str": "1:22.069",
+      "t_final": "1:22.069",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 124,
+      "name": "GIORDANO Valentin",
+      "rec": 0.0,
+      "rec_str": "1:23.185",
+      "t_final": "1:23.185",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 43,
+      "name": "FRITZ Jorge",
+      "rec": 0.0,
+      "rec_str": "1:24.418",
+      "t_final": "1:24.418",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 99,
+      "name": "SCHIEL Juan Pablo",
+      "rec": 0.0,
+      "rec_str": "1:25.119",
+      "t_final": "1:25.119",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
