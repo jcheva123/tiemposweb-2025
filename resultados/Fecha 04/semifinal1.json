@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 1,
+      "name": "FRANCHI Luciano",
+      "rec": 0.0,
+      "rec_str": "1:35.898",
+      "t_final": "1:35.898",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 137,
+      "name": "DAILOFF Numa",
+      "rec": 0.0,
+      "rec_str": "1:37.071",
+      "t_final": "1:37.071",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 44,
+      "name": "PETRACCI Gaston",
+      "rec": 0.0,
+      "rec_str": "1:37.424",
+      "t_final": "1:37.424",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 25,
+      "name": "ANDRADE Joaquin",
+      "rec": 0.0,
+      "rec_str": "1:37.619",
+      "t_final": "1:37.619",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 7,
+      "name": "RESOLA Johnatan",
+      "rec": 0.0,
+      "rec_str": "1:38.428",
+      "t_final": "1:38.428",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 12,
+      "name": "BURGOS Sebastian",
+      "rec": 0.0,
+      "rec_str": "1:37.686",
+      "t_final": "1:38.686",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 7,
+      "number": 158,
+      "name": "GONZALEZ Gustavo",
+      "rec": 0.0,
+      "rec_str": "1:39.451",
+      "t_final": "1:39.451",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 21,
+      "name": "PEREZ MELER Agustin",
+      "rec": 0.0,
+      "rec_str": "1:38.891",
+      "t_final": "1:39.891",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 9,
+      "number": 69,
+      "name": "PERUGINI Flavio",
+      "rec": 0.0,
+      "rec_str": "1:40.196",
+      "t_final": "1:40.196",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 10,
+      "number": 103,
+      "name": "LASTRA MELER Matias",
+      "rec": 0.0,
+      "rec_str": "1:39.707",
+      "t_final": "1:40.707",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 11,
+      "number": 57,
+      "name": "LOPEZ Braian",
+      "rec": 0.0,
+      "rec_str": "1:40.893",
+      "t_final": "1:40.893",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 12,
+      "number": 87,
+      "name": "CALVO Juan Ignacio",
+      "rec": 0.0,
+      "rec_str": "1:41.233",
+      "t_final": "1:41.233",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}

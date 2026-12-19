@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 16,
+      "name": "RODRIGUEZ Juan Cruz",
+      "rec": 0.0,
+      "rec_str": "1:36.086",
+      "t_final": "1:36.086",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 6,
+      "name": "MANCINI Esteban",
+      "rec": 0.0,
+      "rec_str": "1:36.299",
+      "t_final": "1:36.299",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 4,
+      "name": "OYOLA Matias Sebastian",
+      "rec": 0.0,
+      "rec_str": "1:37.536",
+      "t_final": "1:37.536",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 15,
+      "name": "ALTAMIRANO Kevin",
+      "rec": 0.0,
+      "rec_str": "1:37.798",
+      "t_final": "1:37.798",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 20,
+      "name": "TODINO Juan",
+      "rec": 0.0,
+      "rec_str": "1:38.275",
+      "t_final": "1:38.275",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 46,
+      "name": "ZUBELDIA Rodrigo",
+      "rec": 0.0,
+      "rec_str": "1:39.593",
+      "t_final": "1:39.593",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 2,
+      "name": "VALLEJOS Luciano",
+      "rec": 0.0,
+      "rec_str": "1:38.878",
+      "t_final": "1:39.878",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 8,
+      "number": 10,
+      "name": "PUCCINELLI Carlos",
+      "rec": 0.0,
+      "rec_str": "1:40.032",
+      "t_final": "1:40.032",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 9,
+      "number": 77,
+      "name": "ROUAIX Javier",
+      "rec": 0.0,
+      "rec_str": "1:39.382",
+      "t_final": "1:40.382",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 10,
+      "number": 88,
+      "name": "PALMA Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:40.594",
+      "t_final": "1:40.594",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 11,
+      "number": 149,
+      "name": "CALAHORRA Roberto",
+      "rec": 0.0,
+      "rec_str": "1:40.963",
+      "t_final": "1:40.963",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 12,
+      "number": 45,
+      "name": "BRAY Juan P",
+      "rec": 0.0,
+      "rec_str": "1:41.322",
+      "t_final": "1:41.322",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
