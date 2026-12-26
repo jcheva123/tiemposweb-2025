@@ -1,0 +1,72 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 45,
+      "name": "BRAY Juan P",
+      "rec": 0.0,
+      "rec_str": "1:19.045",
+      "t_final": "1:19.045",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 48,
+      "name": "DAILOFF Ramiro",
+      "rec": 0.0,
+      "rec_str": "1:19.505",
+      "t_final": "1:19.505",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 32,
+      "name": "GARCIA Joaquin",
+      "rec": 0.0,
+      "rec_str": "1:20.993",
+      "t_final": "1:20.993",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 106,
+      "name": "BREZINA Federico",
+      "rec": 0.0,
+      "rec_str": "1:21.246",
+      "t_final": "1:21.246",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 122,
+      "name": "MARCOS Alihuen",
+      "rec": 0.0,
+      "rec_str": "1:22.057",
+      "t_final": "1:22.057",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 33,
+      "name": "ZABALEGUI Martin",
+      "rec": 0.0,
+      "rec_str": "1:22.346",
+      "t_final": "1:22.346",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
