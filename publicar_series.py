@@ -31,6 +31,14 @@ def read_grid(path):
     return "\n".join(text.splitlines()).rstrip() + "\n"
 
 
+def normalize_grid(text):
+    # La web separa número y apellido por espacios o tabulaciones.
+    return re.sub(
+        r"^([ \t]*(?:SERIE[ \t]+[0-9]+[ \t]+)?[0-9]+)[ \t]*[-–—][ \t]*",
+        r"\1\t", text, flags=re.MULTILINE | re.IGNORECASE,
+    )
+
+
 def validate_grid(text):
     counts = {}
     numbers = set()
@@ -109,7 +117,7 @@ def main():
         if not filename:
             return
         path = Path(filename)
-        text = read_grid(path)
+        text = normalize_grid(read_grid(path))
         counts = validate_grid(text)
         summary = "\n".join(f"Serie {number}: {count} autos" for number, count in sorted(counts.items()))
         confirmed = messagebox.askyesno(
