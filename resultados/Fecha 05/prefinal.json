@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 40,
+      "name": "DAILOFF Nehuen",
+      "rec": 0.0,
+      "rec_str": "1:38.717",
+      "t_final": "1:38.717",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 15,
+      "name": "ALTAMIRANO Kevin",
+      "rec": 0.0,
+      "rec_str": "1:38.513",
+      "t_final": "1:39.513",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 3,
+      "number": 5,
+      "name": "SALDAMANDO Fernando",
+      "rec": 0.0,
+      "rec_str": "1:40.193",
+      "t_final": "1:40.193",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 6,
+      "name": "MANCINI Esteban",
+      "rec": 0.0,
+      "rec_str": "1:40.332",
+      "t_final": "1:40.332",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 21,
+      "name": "PEREZ MELER Agustin",
+      "rec": 0.0,
+      "rec_str": "1:40.852",
+      "t_final": "1:40.852",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 34,
+      "name": "TORRES Luciano",
+      "rec": 0.0,
+      "rec_str": "1:41.343",
+      "t_final": "1:41.343",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 111,
+      "name": "LARREGUI Tobias",
+      "rec": 0.0,
+      "rec_str": "1:41.826",
+      "t_final": "1:41.826",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 22,
+      "name": "DUPONT Braian",
+      "rec": 0.0,
+      "rec_str": "1:42.465",
+      "t_final": "1:42.465",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 9,
+      "number": 25,
+      "name": "ANDRADE Joaquin",
+      "rec": 0.0,
+      "rec_str": "1:42.690",
+      "t_final": "1:42.690",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 10,
+      "number": 35,
+      "name": "BREZINA Gonzalo",
+      "rec": 0.0,
+      "rec_str": "1:42.136",
+      "t_final": "1:43.136",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 11,
+      "number": 135,
+      "name": "SEMERARO Nahuel",
+      "rec": 0.0,
+      "rec_str": "1:43.294",
+      "t_final": "1:43.294",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 12,
+      "number": 57,
+      "name": "LOPEZ Braian",
+      "rec": 0.0,
+      "rec_str": "1:44.447",
+      "t_final": "1:44.447",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
