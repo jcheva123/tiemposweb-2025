@@ -1,0 +1,83 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 137,
+      "name": "DAILOFF Numa",
+      "rec": 0.0,
+      "rec_str": "1:20.113",
+      "t_final": "1:20.113",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 35,
+      "name": "BREZINA Gonzalo",
+      "rec": 0.0,
+      "rec_str": "1:20.963",
+      "t_final": "1:20.963",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 88,
+      "name": "PALMA Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:21.326",
+      "t_final": "1:21.326",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 37,
+      "name": "MADRIL Braian",
+      "rec": 0.0,
+      "rec_str": "1:21.698",
+      "t_final": "1:21.698",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 80,
+      "name": "PALLOTTI Ivan",
+      "rec": 0.0,
+      "rec_str": "1:28.243",
+      "t_final": "1:29.243",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 6,
+      "number": 129,
+      "name": "JACOB Kevin",
+      "rec": 5.0,
+      "rec_str": "1:28.244",
+      "t_final": "1:30.244",
+      "laps": 1,
+      "penalty": null,
+      "penalty_note": "Puesto + 2\" falsa largada"
+    },
+    {
+      "position": 7,
+      "number": 141,
+      "name": "BLANC Lucas",
+      "rec": 0.0,
+      "rec_str": "1:39.202",
+      "t_final": "1:39.202",
+      "laps": 5,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
