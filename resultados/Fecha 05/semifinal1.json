@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 1,
+      "name": "FRANCHI Luciano",
+      "rec": 0.0,
+      "rec_str": "1:35.702",
+      "t_final": "1:35.702",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 3,
+      "name": "ALTAMIRANO Roy",
+      "rec": 0.0,
+      "rec_str": "1:36.701",
+      "t_final": "1:36.701",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 20,
+      "name": "TODINO Juan",
+      "rec": 0.0,
+      "rec_str": "1:37.183",
+      "t_final": "1:37.183",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 15,
+      "name": "ALTAMIRANO Kevin",
+      "rec": 0.0,
+      "rec_str": "1:38.238",
+      "t_final": "1:38.238",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 35,
+      "name": "BREZINA Gonzalo",
+      "rec": 0.0,
+      "rec_str": "1:38.300",
+      "t_final": "1:38.300",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 6,
+      "name": "MANCINI Esteban",
+      "rec": 0.0,
+      "rec_str": "1:38.852",
+      "t_final": "1:38.852",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 57,
+      "name": "LOPEZ Braian",
+      "rec": 0.0,
+      "rec_str": "1:39.852",
+      "t_final": "1:39.852",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 53,
+      "name": "MONTANARI Nicolas",
+      "rec": 0.0,
+      "rec_str": "1:40.561",
+      "t_final": "1:40.561",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 9,
+      "number": 66,
+      "name": "HOCK Gaston",
+      "rec": 0.0,
+      "rec_str": "1:41.156",
+      "t_final": "1:41.156",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 10,
+      "number": 158,
+      "name": "GONZALEZ Gustavo",
+      "rec": 0.0,
+      "rec_str": "1:40.335",
+      "t_final": "1:41.335",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    },
+    {
+      "position": 11,
+      "number": 59,
+      "name": "TOLEDO Joaquin",
+      "rec": 0.0,
+      "rec_str": "1:41.721",
+      "t_final": "1:41.721",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 12,
+      "number": 137,
+      "name": "DAILOFF Numa",
+      "rec": 0.0,
+      "rec_str": "1:38.794",
+      "t_final": "1:42.794",
+      "laps": 6,
+      "penalty": null,
+      "penalty_note": "Cono(s)"
+    }
+  ]
+}
