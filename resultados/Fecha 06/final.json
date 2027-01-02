@@ -1,0 +1,138 @@
+{
+  "date": null,
+  "time": null,
+  "results": [
+    {
+      "position": 1,
+      "number": 13,
+      "name": "BONIVARDO Fernando",
+      "rec": 0.0,
+      "rec_str": "2:06.163",
+      "t_final": "2:06.163",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 2,
+      "number": 20,
+      "name": "TODINO Juan",
+      "rec": 0.0,
+      "rec_str": "2:07.909",
+      "t_final": "2:07.909",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 3,
+      "number": 4,
+      "name": "OYOLA Matias Sebastian",
+      "rec": 0.0,
+      "rec_str": "2:08.784",
+      "t_final": "2:08.784",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 4,
+      "number": 6,
+      "name": "MANCINI Esteban",
+      "rec": 0.0,
+      "rec_str": "2:10.094",
+      "t_final": "2:10.094",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 5,
+      "number": 18,
+      "name": "ROTH Ezequiel",
+      "rec": 0.0,
+      "rec_str": "2:10.621",
+      "t_final": "2:10.621",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 6,
+      "number": 7,
+      "name": "RESOLA Johnatan",
+      "rec": 0.0,
+      "rec_str": "2:11.117",
+      "t_final": "2:11.117",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 7,
+      "number": 12,
+      "name": "BURGOS Sebastian",
+      "rec": 0.0,
+      "rec_str": "2:11.689",
+      "t_final": "2:11.689",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 8,
+      "number": 1,
+      "name": "FRANCHI Luciano",
+      "rec": 0.0,
+      "rec_str": "2:11.873",
+      "t_final": "2:11.873",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 9,
+      "number": 25,
+      "name": "ANDRADE Joaquin",
+      "rec": 0.0,
+      "rec_str": "2:12.293",
+      "t_final": "2:12.293",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 10,
+      "number": 22,
+      "name": "DUPONT Braian",
+      "rec": 0.0,
+      "rec_str": "2:12.655",
+      "t_final": "2:12.655",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 11,
+      "number": 2,
+      "name": "VALLEJOS Luciano",
+      "rec": 0.0,
+      "rec_str": "2:13.019",
+      "t_final": "2:13.019",
+      "laps": 8,
+      "penalty": null,
+      "penalty_note": null
+    },
+    {
+      "position": 12,
+      "number": 19,
+      "name": "PAGLIALUNGA Eros",
+      "rec": 0.0,
+      "rec_str": "0:03.445",
+      "t_final": "0:03.445",
+      "laps": 0,
+      "penalty": null,
+      "penalty_note": null
+    }
+  ]
+}
